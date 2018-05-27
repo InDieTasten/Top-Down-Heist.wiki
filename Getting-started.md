@@ -11,9 +11,14 @@ Currently, the development environment is tested only on a Windows machine. Simi
 ## Installing
 
 1. Get the repository
-`git clone https://github.com/InDieTasten/Top-Down-Heist.git && cd Top-Down-Heist`
 
-2. Install node modules
+`git clone https://github.com/InDieTasten/Top-Down-Heist.git`
+2. Enter folders
+
+`cd Top-Down-Heist/TopDownHeist`
+
+3. Install node modules
+
 `npm i`
 
 ## Running
