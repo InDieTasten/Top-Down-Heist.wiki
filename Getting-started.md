@@ -12,7 +12,7 @@ Currently, the development environment is tested only on a Windows machine. Simi
 
 1. Get the repository
 
-`git clone https://github.com/InDieTasten/Top-Down-Heist.git
+`git clone https://github.com/InDieTasten/Top-Down-Heist.git`
 
 2. Enter folders
 
