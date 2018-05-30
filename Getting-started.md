@@ -26,4 +26,4 @@ Currently, the development environment is tested only on a Windows machine. Simi
 
 To run the application, open the TopDownHeist.sln solution file with VisualStudio, select "TopDownHeist" as startup project and hit Run (F5 by default).
 
-*Note:* Make sure to run `npm run build` to build the game.bundle.js. When developing on the game client, I recommend using `npm run watch`.
+**Note:** Make sure to run `npm run build` to build the game.bundle.js. When developing on the game client, I recommend using `npm run watch`.
