@@ -4,8 +4,8 @@ Currently, the development environment is tested only on a Windows machine. Simi
 
 ## Prerequisites
 
-- Visual Studio 2017.7.2 or later
-- .NET Core SDK 2.1.300 or later
+- Visual Studio 15.8.7 or later
+- .NET Core SDK 2.1.403 or later
 - NodeJS v8.11.2 or later
 
 ## Installing
